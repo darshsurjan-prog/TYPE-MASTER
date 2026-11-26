@@ -1,0 +1,21 @@
+{
+  "name": "typemaster-arcade",
+  "private": true,
+  "version": "3.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "an-array-of-english-words": "^2.0.0",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "^0.468.0",
+    "peerjs": "^1.5.4"
+  },
+  "devDependencies": {}
+}
